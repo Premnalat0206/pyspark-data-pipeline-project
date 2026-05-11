@@ -1,9 +1,8 @@
-.# Ignore processed data
-data/processed/
-
-# Python cache
 __pycache__/
 *.pyc
 
-# Spark temp files
-*.log
+output/
+logs/
+
+.idea/
+.vscode/

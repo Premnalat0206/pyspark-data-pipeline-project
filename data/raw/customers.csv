@@ -1,7 +1,101 @@
-customer_id,name,city
-1,John,Pune
-2,,Mumbai
-3,Amit,
-4,Riya,Delhi
-4,Riya,Delhi
-5,Karan,Bangalore
+customer_id,customer_name,gender,age
+1,Beverly Moon,M,46
+2,Steven Thomas,F,42
+3,Eric Matthews,M,55
+4,Benjamin Bates,F,28
+5,Bryan Larson,M,39
+6,Timothy Wright,F,39
+7,Kelly Campbell,M,22
+8,Marvin Johnson,F,26
+9,Stephanie Stevenson,M,50
+10,Christina Smith,F,50
+11,Jeanette Foster,F,29
+12,Andrew Mclean,M,44
+13,Scott Reyes,M,28
+14,Lisa Murphy,M,35
+15,Brandon Washington,F,34
+16,Andrea Blackwell,F,40
+17,Paul Sherman,M,59
+18,Vincent Roman,M,33
+19,Christina Mason,F,20
+20,Danielle Taylor,M,50
+21,Christy Davenport,F,55
+22,Donna Lawrence,M,40
+23,Carl Huerta,M,19
+24,Sharon Williams,F,59
+25,Michael Mathews,F,27
+26,Amy Walton,F,55
+27,Michael Cruz,F,30
+28,Erin Allen,F,39
+29,Timothy King,M,18
+30,Ariana Martinez,M,35
+31,Gail Powell,F,20
+32,Laura Watts,F,29
+33,Eric Sheppard,M,47
+34,Nicholas Bowman,M,28
+35,Valerie Porter,F,58
+36,David Davis,M,42
+37,Deborah Guerrero,M,28
+38,Sonya Moore,F,52
+39,Corey Zhang,F,28
+40,Todd Barr,M,40
+41,Chad Garcia,F,19
+42,Julia Payne,M,21
+43,Susan Huang MD,M,50
+44,Anna Cooper,F,34
+45,Valerie Cortez,M,30
+46,Ricky Monroe,M,55
+47,Amanda Johnson,F,52
+48,Robert Butler Jr.,M,32
+49,Brianna Smith,M,53
+50,Heather Page,F,60
+51,Barbara Miranda,M,46
+52,Wesley Rosales,F,23
+53,Nicholas Reyes,M,44
+54,Ralph Vega,M,32
+55,Gary Smith,M,23
+56,James Jackson,M,58
+57,Christopher Lang Jr.,F,34
+58,David Dillon,F,22
+59,Amy Turner,F,36
+60,Darren Robertson,F,45
+61,Priscilla Christian,F,33
+62,Kyle Cook,F,20
+63,Phillip Guzman,M,21
+64,Daniel Hernandez,M,51
+65,Matthew Walls,M,40
+66,Kyle Gardner,F,58
+67,Chelsea Smith,M,23
+68,Deborah Yang,M,33
+69,Robin Patrick,M,19
+70,Samantha Mason,M,18
+71,Elizabeth Freeman,F,39
+72,Taylor Forbes,F,38
+73,Elijah Mcknight,M,32
+74,Kelly Coleman,M,40
+75,Sara Boone,F,22
+76,Erika Barrera,F,19
+77,Lindsey Moon,M,54
+78,Jeff Rodriguez,M,55
+79,Dominic Williams,M,58
+80,Tristan Kennedy,F,41
+81,Christopher Kelley,M,27
+82,Jacob Rhodes,M,38
+83,Richard Lawson,M,36
+84,Gregory Harper,M,39
+85,Carol Patel,F,19
+86,Luis Collins,F,37
+87,Rebecca Black,F,50
+88,Dwayne Keller,F,59
+89,Joshua Brown,M,58
+90,Emily Morales,F,53
+91,Tracy Harmon,F,28
+92,Tara Berg,M,49
+93,Jason Jennings,M,42
+94,Mary Luna,F,51
+95,Catherine Thomas,F,23
+96,Brandon Murray,F,52
+97,Richard Moore,M,25
+98,Jennifer Weeks,F,33
+99,Mary Cox,F,59
+100,Jennifer Baker,F,27
